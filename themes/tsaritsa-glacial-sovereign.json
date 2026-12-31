@@ -1,0 +1,62 @@
+{
+  "id": "tsaritsa-glacial-sovereign",
+  "label": "冰之女皇 · 至冬霜冕",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e16",
+    "foreground": "#f4f8ff",
+    "primary": "#93d4ff",
+    "primaryForeground": "#070f1a",
+    "codeForeground": "#f0dfa8",
+    "sidebar": "#07090f",
+    "card": "#131824",
+    "homeGlow": "#8cd4ff2e",
+    "border": "#8cd4ff28",
+    "cardBorder": "#8cd4ff44",
+    "link": "#a3dfff",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#07090f",
+    "cardStrong": "#1b2233",
+    "borderStrong": "#8cd4ff56",
+    "cardBorderStrong": "#8cd4ff74"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#a3dfff",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#cfefff",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#a3dfff",
+    "operator": "#ebaed4",
+    "variable": "#f4f9ff",
+    "attrValue": "#8ce3ca",
+    "keyword": "#8cd4ff",
+    "function": "#f0dfa8",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tsaritsa-sovereign-v2-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/tsaritsa-sovereign-v2-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-tsaritsa-crown-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

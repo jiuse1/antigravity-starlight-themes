@@ -1,0 +1,62 @@
+{
+  "id": "danica-anchor-night",
+  "label": "达妮卡 · 暗夜雷锚",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0d14",
+    "foreground": "#f6f5fa",
+    "primary": "#f09c75",
+    "primaryForeground": "#1a0b07",
+    "codeForeground": "#8ee0eb",
+    "sidebar": "#08080d",
+    "card": "#181622",
+    "homeGlow": "#f09c752e",
+    "border": "#f09c7528",
+    "cardBorder": "#f09c7544",
+    "link": "#94d8f2",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#08080d",
+    "cardStrong": "#221f30",
+    "borderStrong": "#f09c7556",
+    "cardBorderStrong": "#f09c7574"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#94d8f2",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#ff8ea0",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#94d8f2",
+    "operator": "#ebaed4",
+    "variable": "#f6f5fa",
+    "attrValue": "#8ce3ca",
+    "keyword": "#f09c75",
+    "function": "#8ee0eb",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/danica-night-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/danica-night-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-danica-night-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

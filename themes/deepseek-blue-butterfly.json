@@ -1,0 +1,62 @@
+{
+  "id": "deepseek-blue-butterfly",
+  "label": "DeepSeek · 蓝蝶梦境",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0f22",
+    "foreground": "#f2f6ff",
+    "primary": "#82b8ff",
+    "primaryForeground": "#060f22",
+    "codeForeground": "#9ce2ff",
+    "sidebar": "#060a17",
+    "card": "#121a38",
+    "homeGlow": "#82b8ff2e",
+    "border": "#82b8ff28",
+    "cardBorder": "#82b8ff44",
+    "link": "#9ec8ff",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#060a17",
+    "cardStrong": "#1a254c",
+    "borderStrong": "#82b8ff56",
+    "cardBorderStrong": "#82b8ff74"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#9ec8ff",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#c4c2ff",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#9ec8ff",
+    "operator": "#ebaed4",
+    "variable": "#f2f6ff",
+    "attrValue": "#8ce3ca",
+    "keyword": "#82b8ff",
+    "function": "#9ce2ff",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/deepseek-butterfly-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/deepseek-butterfly-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-deepseek-bfly-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

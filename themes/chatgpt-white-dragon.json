@@ -1,0 +1,62 @@
+{
+  "id": "chatgpt-white-dragon",
+  "label": "ChatGPT · 穹顶白龙",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e19",
+    "foreground": "#f4f6ff",
+    "primary": "#9eb8ff",
+    "primaryForeground": "#070c1a",
+    "codeForeground": "#c8b8ff",
+    "sidebar": "#070911",
+    "card": "#14192b",
+    "homeGlow": "#9eb8ff2e",
+    "border": "#9eb8ff28",
+    "cardBorder": "#9eb8ff44",
+    "link": "#a8d2ff",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#070911",
+    "cardStrong": "#1d243d",
+    "borderStrong": "#9eb8ff56",
+    "cardBorderStrong": "#9eb8ff74"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#a8d2ff",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#d9e4ff",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#a8d2ff",
+    "operator": "#ebaed4",
+    "variable": "#f4f6ff",
+    "attrValue": "#8ce3ca",
+    "keyword": "#9eb8ff",
+    "function": "#c8b8ff",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/chatgpt-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chatgpt-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-chatgpt-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "genshin-nodkrai-keyart",
+  "label": "空月之歌 · 挪德卡莱",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0b1c",
+    "foreground": "#f6f4ff",
+    "primary": "#a9a6ff",
+    "primaryForeground": "#0c0a21",
+    "codeForeground": "#ff9ec4",
+    "sidebar": "#080612",
+    "card": "#17132e",
+    "homeGlow": "#a9a6ff2e",
+    "border": "#a9a6ff28",
+    "cardBorder": "#a9a6ff44",
+    "link": "#96d2ff",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#080612",
+    "cardStrong": "#221b42",
+    "borderStrong": "#a9a6ff56",
+    "cardBorderStrong": "#a9a6ff74"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#96d2ff",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#f5d796",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#96d2ff",
+    "operator": "#ebaed4",
+    "variable": "#f6f4ff",
+    "attrValue": "#8ce3ca",
+    "keyword": "#a9a6ff",
+    "function": "#ff9ec4",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/nodkrai-keyart-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/nodkrai-keyart-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-nodkrai-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

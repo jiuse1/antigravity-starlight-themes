@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <style>
+      .sym-a  { animation: pulseA 7.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sym-b  { animation: pulseA 9.8s ease-in-out infinite 2.5s; transform-box: fill-box; transform-origin: center; }
+      .mote-a { animation: driftA 13.5s ease-in-out infinite; }
+      .mote-b { animation: driftA 11.0s ease-in-out infinite 3.2s; }
+      @keyframes pulseA {
+        0%, 100% { transform: scale(0.86); opacity: 0.28; }
+        50%      { transform: scale(1.10); opacity: 0.76; }
+      }
+      @keyframes driftA {
+        0%   { transform: translateY(20px) translateX(0px); opacity: 0; }
+        26%  { opacity: 0.64; }
+        68%  { transform: translateY(-24px) translateX(3px); opacity: 0.44; }
+        100% { transform: translateY(-54px) translateX(-2px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sym-a, .sym-b, .mote-a, .mote-b { animation: none !important; }
+      }
+    </style>
+
+    <linearGradient id="readGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"    stop-color="#0b0918" stop-opacity="0"/>
+      <stop offset="3.5%"  stop-color="#0b0918" stop-opacity="0.28"/>
+      <stop offset="7.5%"  stop-color="#0b0918" stop-opacity="0.58"/>
+      <stop offset="14%"   stop-color="#0b0918" stop-opacity="0.64"/>
+      <stop offset="86%"   stop-color="#0b0918" stop-opacity="0.64"/>
+      <stop offset="92.5%" stop-color="#0b0918" stop-opacity="0.58"/>
+      <stop offset="96.5%" stop-color="#0b0918" stop-opacity="0.28"/>
+      <stop offset="100%"  stop-color="#0b0918" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="railLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a9a6ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#a9a6ff" stop-opacity="0.26"/>
+      <stop offset="52%" stop-color="#f5d796" stop-opacity="0.32"/>
+      <stop offset="82%" stop-color="#a9a6ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a9a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#a9a6ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a9a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#readGlass)"/>
+
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMinYMid meet">
+    <line x1="14" y1="68" x2="14" y2="932" stroke="url(#railLine)" stroke-width="1"/>
+    <g class="sym-a" transform="translate(23, 195)"><circle cx="0" cy="0" r="11" fill="url(#halo)"/><path d="M 0,-9.5 C 0.9,-2.5 2.5,-0.9 9.5,0 C 2.5,0.9 0.9,2.5 0,9.5 C -0.9,2.5 -2.5,0.9 -9.5,0 C -2.5,-0.9 -0.9,-2.5 0,-9.5 Z" fill="#a9a6ff"/><circle cx="0" cy="0" r="1.6" fill="#ffffff"/></g>
+    <g class="sym-b" transform="translate(24, 540)"><path d="M 0,-7.5 C 0.7,-1.8 1.8,-0.7 7.5,0 C 1.8,0.7 0.7,1.8 0,7.5 C -0.7,1.8 -1.8,0.7 -7.5,0 C -1.8,-0.7 -0.7,-1.8 0,-7.5 Z" fill="#f5d796"/></g>
+    <g class="sym-a" transform="translate(22, 825)" style="animation-delay: 2.1s;"><path d="M 0,-9.5 C 0.9,-2.5 2.5,-0.9 9.5,0 C 2.5,0.9 0.9,2.5 0,9.5 C -0.9,2.5 -2.5,0.9 -9.5,0 C -2.5,-0.9 -0.9,-2.5 0,-9.5 Z" fill="#a9a6ff"/><circle cx="0" cy="0" r="1.6" fill="#ffffff"/></g>
+    <circle class="mote-a" cx="19" cy="355" r="1.7" fill="#a9a6ff"/>
+    <circle class="mote-b" cx="27" cy="680" r="1.5" fill="#f5d796"/>
+    <circle class="mote-a" cx="17" cy="895" r="1.6" fill="#a9a6ff" style="animation-delay: 4.3s;"/>
+  </svg>
+
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMaxYMid meet">
+    <line x1="46" y1="68" x2="46" y2="932" stroke="url(#railLine)" stroke-width="1"/>
+    <g class="sym-b" transform="translate(36, 240)"><path d="M 0,-7.5 C 0.7,-1.8 1.8,-0.7 7.5,0 C 1.8,0.7 0.7,1.8 0,7.5 C -0.7,1.8 -1.8,0.7 -7.5,0 C -1.8,-0.7 -0.7,-1.8 0,-7.5 Z" fill="#f5d796"/></g>
+    <g class="sym-a" transform="translate(35, 610)" style="animation-delay: 3.0s;"><circle cx="0" cy="0" r="11" fill="url(#halo)"/><path d="M 0,-9.5 C 0.9,-2.5 2.5,-0.9 9.5,0 C 2.5,0.9 0.9,2.5 0,9.5 C -0.9,2.5 -2.5,0.9 -9.5,0 C -2.5,-0.9 -0.9,-2.5 0,-9.5 Z" fill="#a9a6ff"/><circle cx="0" cy="0" r="1.6" fill="#ffffff"/></g>
+    <circle class="mote-b" cx="38" cy="400" r="1.6" fill="#f5d796" style="animation-delay: 1.5s;"/>
+    <circle class="mote-a" cx="33" cy="735" r="1.7" fill="#a9a6ff" style="animation-delay: 2.8s;"/>
+    <circle class="mote-b" cx="40" cy="910" r="1.5" fill="#f5d796" style="animation-delay: 4.8s;"/>
+  </svg>
+</svg>

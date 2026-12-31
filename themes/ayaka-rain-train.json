@@ -1,0 +1,62 @@
+{
+  "id": "ayaka-rain-train",
+  "label": "神里绫华 · 雨夜电车",
+  "mode": "dark",
+  "seeds": {
+    "background": "#110f18",
+    "foreground": "#f4f2f8",
+    "primary": "#b4a8e0",
+    "primaryForeground": "#0f0c1a",
+    "codeForeground": "#f2cfa0",
+    "sidebar": "#0b0910",
+    "card": "#1a1724",
+    "homeGlow": "#b4a8e02e",
+    "border": "#b4a8e028",
+    "cardBorder": "#b4a8e044",
+    "link": "#a6c8f5",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#0b0910",
+    "cardStrong": "#242032",
+    "borderStrong": "#b4a8e056",
+    "cardBorderStrong": "#b4a8e074"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#a6c8f5",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#d8cbe8",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#a6c8f5",
+    "operator": "#ebaed4",
+    "variable": "#f4f2f8",
+    "attrValue": "#8ce3ca",
+    "keyword": "#b4a8e0",
+    "function": "#f2cfa0",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ayaka-rain-train-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ayaka-rain-train-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-ayaka-rain-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

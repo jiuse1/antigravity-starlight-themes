@@ -1,0 +1,62 @@
+{
+  "id": "claude-amber-rose",
+  "label": "Claude · 暖阳白玫",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16100b",
+    "foreground": "#fbf4eb",
+    "primary": "#f2a96b",
+    "primaryForeground": "#1c0f06",
+    "codeForeground": "#f7d494",
+    "sidebar": "#0f0b07",
+    "card": "#231911",
+    "homeGlow": "#f2a96b2e",
+    "border": "#f2a96b28",
+    "cardBorder": "#f2a96b44",
+    "link": "#ffbe85",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#0f0b07",
+    "cardStrong": "#2f2217",
+    "borderStrong": "#f2a96b56",
+    "cardBorderStrong": "#f2a96b74"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#ffbe85",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#f5e3c6",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#ffbe85",
+    "operator": "#ebaed4",
+    "variable": "#fbf4eb",
+    "attrValue": "#8ce3ca",
+    "keyword": "#f2a96b",
+    "function": "#f7d494",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/claude-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/claude-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-claude-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

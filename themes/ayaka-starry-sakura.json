@@ -1,0 +1,62 @@
+{
+  "id": "ayaka-starry-sakura",
+  "label": "神里绫华 · 星夜粉樱",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b1022",
+    "foreground": "#f6f5ff",
+    "primary": "#ff9ec4",
+    "primaryForeground": "#1b0812",
+    "codeForeground": "#9ed8ff",
+    "sidebar": "#070a17",
+    "card": "#131b36",
+    "homeGlow": "#ff9ec42e",
+    "border": "#ff9ec428",
+    "cardBorder": "#ff9ec444",
+    "link": "#a6d6ff",
+    "success": "#78e0c2",
+    "warning": "#f5d796",
+    "error": "#ff8298",
+    "sidebarStrong": "#070a17",
+    "cardStrong": "#1b264a",
+    "borderStrong": "#ff9ec456",
+    "cardBorderStrong": "#ff9ec474"
+  },
+  "syntax": {
+    "comment": "#9ba8c4",
+    "punctuation": "#c6d1e8",
+    "property": "#a6d6ff",
+    "deleted": "#ff8298",
+    "inserted": "#78e0c2",
+    "tag": "#f7c2d8",
+    "constant": "#f5d796",
+    "number": "#f5d796",
+    "string": "#8ce3ca",
+    "attrName": "#c6b5ff",
+    "builtin": "#a6d6ff",
+    "operator": "#ebaed4",
+    "variable": "#f6f5ff",
+    "attrValue": "#8ce3ca",
+    "keyword": "#ff9ec4",
+    "function": "#9ed8ff",
+    "className": "#fae2a8",
+    "regex": "#ebaed4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ayaka-starry-sakura-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ayaka-starry-sakura-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-ayaka-sakura-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

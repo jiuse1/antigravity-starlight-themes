@@ -1,8 +1,8 @@
 {
   "name": "antigravity-starlight-themes",
-  "displayName": "Starlight Themes (Gemini & 宵宫)",
-  "description": "3 high-resolution Dark Mode UI themes for Google Antigravity featuring Gemini Starblade, Gemini Moonlit, and Genshin Impact Yoimiya (2.5K WebP wallpapers + feathered reading-glass SVG accents).",
-  "version": "3.0.0",
+  "displayName": "Starlight Themes",
+  "description": "20 curated S-tier 2.5K Dark Mode UI themes for Google Antigravity — AI Personification All-Stars (Gemini, ChatGPT, Claude, Grok, Kimi, DeepSeek) & Genshin Impact masterpieces (Ayaka, Tsaritsa, Danica, Hu Tao, Shenhe, Yoimiya, Nod-Krai Key Art) with 64% feathered reading-glass SVG accents.",
+  "version": "4.0.0",
   "logo": "assets/logo.svg",
   "author": {
     "name": "jiuse1",
@@ -11,8 +11,8 @@
   "homepage": "https://github.com/jiuse1/antigravity-starlight-themes",
   "repository": "https://github.com/jiuse1/antigravity-starlight-themes",
   "suggestedPrompts": [
-    "微调 Gemini 或宵宫主题对话页壁纸的透明度",
+    "微调任意一套主题对话页壁纸的透明度或阅读玻璃幕浓度",
     "调整主题配色或代码语法高亮对比度",
-    "为当前主题新增或更换自定义壁纸"
+    "为 Starlight Themes 新增或更换自定义壁纸"
   ]
 }
