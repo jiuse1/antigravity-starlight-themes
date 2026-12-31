@@ -1,0 +1,65 @@
+{
+  // 原神·宵宫 深色：雾蓝绯焰 × 银蓝雨夜
+  "id": "yoimiya-dark",
+  "label": "宵宫 · 琉焰华舞",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111621",
+    "foreground": "#edf1f9",
+    "primary": "#f0805c",
+    "primaryForeground": "#140d0f",
+    "codeForeground": "#f2ce91",
+
+    "sidebar": "#0c1019",
+    "card": "#181f2f",
+    "homeGlow": "#8fb3e82e",
+    "border": "#9eb8e024",
+    "cardBorder": "#9eb8e03a",
+    "link": "#8fc2ff",
+    "success": "#73d4b4",
+    "warning": "#f2ce91",
+    "error": "#f47482",
+
+    "sidebarStrong": "#080b12",
+    "cardStrong": "#20293d",
+    "borderStrong": "#9eb8e052",
+    "cardBorderStrong": "#f0805c66"
+  },
+  "syntax": {
+    "comment": "#94a3c2",
+    "punctuation": "#b8c4db",
+    "property": "#f2b28c",
+    "deleted": "#f47482",
+    "inserted": "#73d4b4",
+    "tag": "#f08374",
+    "constant": "#f2ce91",
+    "number": "#f2ce91",
+    "string": "#8ad4be",
+    "attrName": "#f2ba82",
+    "builtin": "#88c9f7",
+    "operator": "#e89cb8",
+    "variable": "#edf1f9",
+    "attrValue": "#8ad4be",
+    "keyword": "#f0825e",
+    "function": "#93c5fd",
+    "className": "#f6d89e",
+    "regex": "#e89cb8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/yoimiya-home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/yoimiya-chat-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.54
+    },
+    "chatColumn": {
+      "src": "assets/column-yoimiya-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.78
+    }
+  }
+}

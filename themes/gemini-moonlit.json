@@ -1,0 +1,65 @@
+{
+  // Gemini · 紫夜满月（深色）
+  "id": "gemini-moonlit",
+  "label": "Gemini · 紫夜满月",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0a1b",
+    "foreground": "#f7f5ff",
+    "primary": "#be9fff",
+    "primaryForeground": "#130c24",
+    "codeForeground": "#f5daa0",
+
+    "sidebar": "#080612",
+    "card": "#140f29",
+    "homeGlow": "#be9fff2a",
+    "border": "#c4b0ff2a",
+    "cardBorder": "#c4b0ff45",
+    "link": "#a8c4ff",
+    "success": "#7ce0c6",
+    "warning": "#f5daa0",
+    "error": "#fa7d98",
+
+    "sidebarStrong": "#06050e",
+    "cardStrong": "#1d1638",
+    "borderStrong": "#c4b0ff58",
+    "cardBorderStrong": "#d5c4ff75"
+  },
+  "syntax": {
+    "comment": "#a29ac7",
+    "punctuation": "#cbc4e8",
+    "property": "#d9bdff",
+    "deleted": "#fa7d98",
+    "inserted": "#7ce0c6",
+    "tag": "#f5aad4",
+    "constant": "#f5daa0",
+    "number": "#f5daa0",
+    "string": "#8fe0ca",
+    "attrName": "#bacaff",
+    "builtin": "#99c8ff",
+    "operator": "#f2aad8",
+    "variable": "#f7f5ff",
+    "attrValue": "#8fe0ca",
+    "keyword": "#c9a4ff",
+    "function": "#a0c4ff",
+    "className": "#fae4b2",
+    "regex": "#f2aad8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/moonlit-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/moonlit-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-moonlit-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

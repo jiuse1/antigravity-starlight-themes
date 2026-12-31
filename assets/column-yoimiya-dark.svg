@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <style>
+      .rain-a { animation: rainFall 6.8s linear infinite; }
+      .rain-b { animation: rainFall 8.4s linear infinite 2.1s; }
+      .rain-c { animation: rainFall 7.6s linear infinite 4.3s; }
+      .dust-a { animation: dustRise 14s ease-in-out infinite; }
+      .dust-b { animation: dustRise 11.5s ease-in-out infinite 3.2s; }
+      .glint-a { animation: starGlint 7.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .glint-b { animation: starGlint 9.2s ease-in-out infinite 2.6s; transform-box: fill-box; transform-origin: center; }
+      .petal-a { animation: petalFloat 15s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+      @keyframes rainFall {
+        0%   { transform: translateY(-48px) translateX(6px); opacity: 0; }
+        18%  { opacity: 0.55; }
+        82%  { opacity: 0.42; }
+        100% { transform: translateY(84px) translateX(-10px); opacity: 0; }
+      }
+      @keyframes dustRise {
+        0%   { transform: translateY(20px) translateX(0px); opacity: 0; }
+        25%  { opacity: 0.72; }
+        60%  { transform: translateY(-24px) translateX(4px); opacity: 0.52; }
+        100% { transform: translateY(-54px) translateX(-2px); opacity: 0; }
+      }
+      @keyframes starGlint {
+        0%, 100% { transform: scale(0.84) rotate(0deg); opacity: 0.30; }
+        50%      { transform: scale(1.12) rotate(10deg); opacity: 0.78; }
+      }
+      @keyframes petalFloat {
+        0%, 100% { transform: translateY(0px) rotate(-8deg); opacity: 0.32; }
+        50%      { transform: translateY(-12px) rotate(12deg); opacity: 0.65; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rain-a, .rain-b, .rain-c, .dust-a, .dust-b, .glint-a, .glint-b, .petal-a {
+          animation: none !important;
+        }
+      }
+    </style>
+
+    <!-- Whisper-soft moonlit silver-blue edge rail (center 94% completely transparent) -->
+    <linearGradient id="moonRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9cc2f5" stop-opacity="0.09"/>
+      <stop offset="2.4%" stop-color="#9cc2f5" stop-opacity="0.025"/>
+      <stop offset="5%" stop-color="#9cc2f5" stop-opacity="0"/>
+      <stop offset="95%" stop-color="#9cc2f5" stop-opacity="0"/>
+      <stop offset="97.6%" stop-color="#9cc2f5" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#9cc2f5" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <linearGradient id="rainThread" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8d6ff" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#b8d6ff" stop-opacity="0.30"/>
+      <stop offset="52%" stop-color="#e2eeff" stop-opacity="0.40"/>
+      <stop offset="82%" stop-color="#f2ce91" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#f2ce91" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rainStreak" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#c4ddff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <radialGradient id="dropBokeh" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#9ec5ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9ec5ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldGlint" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#f2ce91" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f0805c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#moonRail)"/>
+
+  <!-- LEFT READING-COLUMN GUTTER ANCHOR (moonlit rain & subtle champagne/crimson dust) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMinYMid meet">
+    <line x1="12" y1="70" x2="12" y2="930" stroke="url(#rainThread)" stroke-width="1" stroke-dasharray="2 8"/>
+
+    <!-- Moonlit water bokeh droplets -->
+    <circle cx="24" cy="195" r="7" fill="url(#dropBokeh)" opacity="0.55"/>
+    <circle cx="17" cy="485" r="5" fill="url(#dropBokeh)" opacity="0.45"/>
+    <circle cx="26" cy="790" r="6.5" fill="url(#dropBokeh)" opacity="0.48"/>
+
+    <!-- Fine slanted silver rain streaks -->
+    <line class="rain-a" x1="25" y1="120" x2="20" y2="164" stroke="url(#rainStreak)" stroke-width="1.1" stroke-linecap="round"/>
+    <line class="rain-b" x1="18" y1="410" x2="13" y2="458" stroke="url(#rainStreak)" stroke-width="1.0" stroke-linecap="round"/>
+    <line class="rain-c" x1="28" y1="680" x2="23" y2="726" stroke="url(#rainStreak)" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Champagne-gold star glint -->
+    <g class="glint-a" transform="translate(22, 290)">
+      <circle cx="0" cy="0" r="11" fill="url(#goldGlint)"/>
+      <path d="M 0,-8.5 L 1.4,-1.4 L 8.5,0 L 1.4,1.4 L 0,8.5 L -1.4,1.4 L -8.5,0 L -1.4,-1.4 Z" fill="#f6ddb0"/>
+    </g>
+
+    <!-- Delicate crimson-flame ember petal accent -->
+    <path class="petal-a" d="M 20,602 C 25,595 30,598 27,606 C 24,612 18,610 20,602 Z" fill="#f0805c" opacity="0.68"/>
+
+    <!-- Rising champagne & crimson-gold stardust -->
+    <circle class="dust-a" cx="19" cy="365" r="1.8" fill="#f2ce91"/>
+    <circle class="dust-b" cx="27" cy="640" r="1.6" fill="#f0805c"/>
+    <circle class="dust-a" cx="16" cy="875" r="1.9" fill="#c4ddff" style="animation-delay: 5.2s;"/>
+  </svg>
+
+  <!-- RIGHT READING-COLUMN GUTTER ANCHOR -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 60 1000" preserveAspectRatio="xMaxYMid meet">
+    <line x1="48" y1="70" x2="48" y2="930" stroke="url(#rainThread)" stroke-width="1" stroke-dasharray="2 8"/>
+
+    <!-- Moonlit water bokeh droplets -->
+    <circle cx="35" cy="155" r="6" fill="url(#dropBokeh)" opacity="0.5"/>
+    <circle cx="40" cy="540" r="7.5" fill="url(#dropBokeh)" opacity="0.45"/>
+    <circle cx="34" cy="845" r="5.5" fill="url(#dropBokeh)" opacity="0.5"/>
+
+    <!-- Fine slanted silver rain streaks -->
+    <line class="rain-b" x1="39" y1="210" x2="34" y2="256" stroke="url(#rainStreak)" stroke-width="1.1" stroke-linecap="round"/>
+    <line class="rain-c" x1="43" y1="505" x2="38" y2="552" stroke="url(#rainStreak)" stroke-width="1.0" stroke-linecap="round"/>
+    <line class="rain-a" x1="37" y1="765" x2="32" y2="810" stroke="url(#rainStreak)" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Moonlit silver-gold glint -->
+    <g class="glint-b" transform="translate(36, 395)">
+      <circle cx="0" cy="0" r="10" fill="url(#goldGlint)"/>
+      <path d="M 0,-8 L 1.3,-1.3 L 8,0 L 1.3,1.3 L 0,8 L -1.3,1.3 L -8,0 L -1.3,-1.3 Z" fill="#dbeafe"/>
+    </g>
+
+    <!-- Delicate crimson-flame ember petal accent -->
+    <path class="petal-a" d="M 34,705 C 39,698 44,701 41,709 C 38,715 32,713 34,705 Z" fill="#f0805c" opacity="0.64" style="animation-delay: 4.1s;"/>
+
+    <!-- Rising stardust -->
+    <circle class="dust-b" cx="38" cy="310" r="1.7" fill="#f2ce91" style="animation-delay: 1.4s;"/>
+    <circle class="dust-a" cx="33" cy="615" r="1.8" fill="#c4ddff" style="animation-delay: 2.9s;"/>
+    <circle class="dust-b" cx="41" cy="895" r="1.6" fill="#f0805c" style="animation-delay: 4.8s;"/>
+  </svg>
+</svg>

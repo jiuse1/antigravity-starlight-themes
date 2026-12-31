@@ -1,0 +1,65 @@
+{
+  // Gemini · 星辉双剑（深色）
+  "id": "gemini-starblade",
+  "label": "Gemini · 星辉双剑",
+  "mode": "dark",
+  "seeds": {
+    "background": "#080c1a",
+    "foreground": "#f5f7ff",
+    "primary": "#7cb0ff",
+    "primaryForeground": "#070c1a",
+    "codeForeground": "#f7dc94",
+
+    "sidebar": "#060914",
+    "card": "#0e152b",
+    "homeGlow": "#7cb0ff2e",
+    "border": "#8cb8ff2a",
+    "cardBorder": "#8cb8ff45",
+    "link": "#99d8ff",
+    "success": "#73deb9",
+    "warning": "#f7dc94",
+    "error": "#ff7a92",
+
+    "sidebarStrong": "#04060e",
+    "cardStrong": "#151e3b",
+    "borderStrong": "#8cb8ff58",
+    "cardBorderStrong": "#a4c8ff75"
+  },
+  "syntax": {
+    "comment": "#96a8cf",
+    "punctuation": "#c2d0ed",
+    "property": "#9edcff",
+    "deleted": "#ff7a92",
+    "inserted": "#73deb9",
+    "tag": "#90b8ff",
+    "constant": "#f7dc94",
+    "number": "#f7dc94",
+    "string": "#85e0c2",
+    "attrName": "#bfaaff",
+    "builtin": "#82d6fc",
+    "operator": "#ddaaff",
+    "variable": "#f5f7ff",
+    "attrValue": "#85e0c2",
+    "keyword": "#b99eff",
+    "function": "#87beff",
+    "className": "#fae2a5",
+    "regex": "#ddaaff"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/starblade-uhd.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/starblade-uhd.webp",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/column-starblade-glass.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
